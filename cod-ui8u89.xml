@@ -16,7 +16,9 @@
         <!--The Creeds Of Christendom, with a History and Critical Notes: Volume 2, The Greek and  Latin creeds, with translations by Schaff, Philip, 1819-1893; -->
         <!--https://archive.org/details/TheCreedsOfChristendomV2/page/66/mode/2up-->
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/TheCreedsOfChristendomV2/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/TheCreedsOfChristendomV2/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest, checked against v3 -->
+        <manifestOfficial>https://iiif.archive.org/iiif/2/TheCreedsOfChristendomV2/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

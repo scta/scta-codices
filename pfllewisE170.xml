@@ -14,7 +14,9 @@
         <!--<holdingInstitution>http://scta.info/resource/I-pdn3as</holdingInstitution>-->
         <!--<libraryRecord>http://hdl.library.upenn.edu/1017/d/medren/9942864553503681</libraryRecord>-->
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/lewis_e_170/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/lewis_e_170/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); manifest rebuilt from archive.org's data in archivelab's canvas-image pairing, each canvas sized as its image -->
+        <manifestOfficial>https://scta.info/iiif/codex/pfllewisE170/manifest</manifestOfficial>
       </item>
     </hasItems>
   </head>

@@ -10,7 +10,9 @@
         <canonical>true</canonical>
         <shortid>Louvain1904/item1</shortid>
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/lesquatrepremier00godf/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/lesquatrepremier00godf/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest gives its canvases the size of the next image; v3 used -->
+        <manifestOfficial>https://iiif.archive.org/iiif/3/lesquatrepremier00godf/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

@@ -11,7 +11,9 @@
         <shortid>cod-Vba2v2/item1</shortid>
         <!-- https://archive.org/details/A336050/-->
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/A336050/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/A336050/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest, checked against v3 -->
+        <manifestOfficial>https://iiif.archive.org/iiif/2/A336050/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

@@ -16,7 +16,9 @@
         <!-- http://www.brynmawr.edu/library/speccoll/guides/ms5.shtml -->
         <!-- http://bibliophilly.library.upenn.edu/viewer.php?id=MS%205#page/1/mode/2up -->
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/BMC_MS5/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/BMC_MS5/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest, checked against v3 -->
+        <manifestOfficial>https://iiif.archive.org/iiif/2/BMC_MS5/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

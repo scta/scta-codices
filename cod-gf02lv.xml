@@ -16,7 +16,9 @@
         <!-- https://archive.org/details/sanselmicantuari01anse -->
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
 
-        <manifestOfficial>https://iiif.archivelab.org/iiif/lesquodlibetcinq00godf/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/lesquodlibetcinq00godf/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); manifest rebuilt from archive.org's data in archivelab's canvas-image pairing, each canvas sized as its image -->
+        <manifestOfficial>https://scta.info/iiif/codex/cod-gf02lv/manifest</manifestOfficial>
         <!-- not in copyright as noted on iiif.org page; also obious form 1904 date -->
       </item>
     </hasItems>

@@ -17,7 +17,9 @@
         <holdingInstitution>http://scta.info/resource/I-avn3fd</holdingInstitution>
         <callNumber/>
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/bub_gb_ePuIB0WhTz8C/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/bub_gb_ePuIB0WhTz8C/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest, checked against v3 -->
+        <manifestOfficial>https://iiif.archive.org/iiif/2/bub_gb_ePuIB0WhTz8C/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

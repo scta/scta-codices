@@ -12,7 +12,9 @@
       <item>
         <shortid>Lyon1557/item1</shortid>
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/bub_gb_5cGE3gBdYukC/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/bub_gb_5cGE3gBdYukC/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); archive.org's v2 manifest, checked against v3 -->
+        <manifestOfficial>https://iiif.archive.org/iiif/2/bub_gb_5cGE3gBdYukC/manifest.json</manifestOfficial>
       </item>
     </hasItems>
   </head>

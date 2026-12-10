@@ -10,7 +10,9 @@
         <canonical>true</canonical>
         <shortid>quaracchi1916b/item1</shortid>
         <canvasBase>https://iiif.archivelab.org/iiif/</canvasBase>
-        <manifestOfficial>https://iiif.archivelab.org/iiif/libriivsententia02pete/manifest.json</manifestOfficial>
+        <!--<manifestOfficial>https://iiif.archivelab.org/iiif/libriivsententia02pete/manifest.json</manifestOfficial>
+        iiif.archivelab.org no longer answers (2026-12-10); manifest rebuilt from archive.org's data in archivelab's canvas-image pairing, each canvas sized as its image -->
+        <manifestOfficial>https://scta.info/iiif/codex/quaracchi1916b/manifest</manifestOfficial>
       </item>
     </hasItems>
   </head>
