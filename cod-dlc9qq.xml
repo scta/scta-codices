@@ -6,6 +6,7 @@
     <title>Bnf, Latin 12926</title>
     <!-- contains text of de las casas apologia -->
     <initial>L</initial>
+    <date>1601/1700</date> <!-- from the Gallica manifest "1601-1700" -->
     <hasItems>
       <item>
         <canonical>true</canonical>
