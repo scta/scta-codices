@@ -8,7 +8,7 @@
     <!-- Contains Gellone Sacramentary  -->
     <initial>P</initial>
     <!--<place>place</place>-->
-    <date>779A</date> <!-- from bnf manifest "0780-0800" -->
+    <date>0780/0800</date> <!-- from bnf manifest "0780-0800" -->
     <hasItems>
       <item>
         <label>BnF Latin, 12048</label>
