@@ -4,10 +4,10 @@
     <type>book</type>
     <shortid alias="Paris1632">cod-Zy765t</shortid>
     <title>Paris 1632</title>
+    <initial>V</initial>
     <!-- contains Collections of William St. Amour -->
     <place>Paris, France</place>
     <date>1632</date>
-    <initial>V</initial>
     <hasItems>
       <item>
         <!--<label></label>-->
@@ -4233,6 +4233,17 @@
           <shortid>cod-Zy765t/489/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>489</canvasslug>
+        </ISurface>
+      </hasISurfaces>
+    </surface>
+    <surface>
+      <shortid>cod-Zy765t/490</shortid>
+      <label>490</label>
+      <hasISurfaces>
+        <ISurface>
+          <shortid>cod-Zy765t/490/item1</shortid>
+          <canonical>true</canonical>
+          <canvasslug>490</canvasslug>
         </ISurface>
       </hasISurfaces>
     </surface>

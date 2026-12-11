@@ -11120,6 +11120,35 @@
               "on": "http://scta.info/iiif/cod-Zy765t/canvas/489"
             }
           ]
+        },
+        {
+          "@context": "http://iiif.io/api/presentation/2/context.json",
+          "@id": "http://scta.info/iiif/cod-Zy765t/canvas/490",
+          "@type": "sc:Canvas",
+          "label": "490",
+          "height": 3508,
+          "width": 2592,
+          "images": [
+            {
+              "@context": "http://iiif.io/api/presentation/2/context.json",
+              "@id": "http://scta.info/iiif/cod-Zy765t/annotation/490",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "resource": {
+                "@id": "http://scta.info/iiif/cod-Zy765t/res/490",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "service": {
+                  "@context": "http://iiif.io/api/image/2/context.json",
+                  "@id": "https://loris2.scta.info/cod-Zy765t/490.jpg",
+                  "profile": "http://iiif.io/api/image/2/level2.json"
+                },
+                "height": 3508,
+                "width": 2592
+              },
+              "on": "http://scta.info/iiif/cod-Zy765t/canvas/490"
+            }
+          ]
         }
       ]
     }
