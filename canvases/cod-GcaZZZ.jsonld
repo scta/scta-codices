@@ -74,35 +74,6 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/191v",
-          "@type": "sc:Canvas",
-          "label": "191v",
-          "height": 4119,
-          "width": 2484,
-          "images": [
-            {
-              "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/191v-image",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/191v",
-              "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/191v",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "height": 4119,
-                "width": 2484,
-                "service": {
-                  "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/191v.jpg",
-                  "profile": "https://iiif.io/api/image/2/level2.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "@context": "https://iiif.io/api/presentation/2/context.json",
           "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/191r",
           "@type": "sc:Canvas",
           "label": "191r",
@@ -124,6 +95,35 @@
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
                   "@id": "https://loris2.scta.info/cod-GcaZZZ/191r.jpg",
+                  "profile": "https://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://iiif.io/api/presentation/2/context.json",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/191v",
+          "@type": "sc:Canvas",
+          "label": "191v",
+          "height": 4119,
+          "width": 2484,
+          "images": [
+            {
+              "@context": "https://iiif.io/api/presentation/2/context.json",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/191v-image",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/191v",
+              "resource": {
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/191v",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 4119,
+                "width": 2484,
+                "service": {
+                  "@context": "https://iiif.io/api/image/2/context.json",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/191v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -248,35 +248,6 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/194v",
-          "@type": "sc:Canvas",
-          "label": "194v",
-          "height": 4119,
-          "width": 2484,
-          "images": [
-            {
-              "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/194v-image",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/194v",
-              "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/194v",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "height": 4119,
-                "width": 2484,
-                "service": {
-                  "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/194v.jpg",
-                  "profile": "https://iiif.io/api/image/2/level2.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "@context": "https://iiif.io/api/presentation/2/context.json",
           "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/194r",
           "@type": "sc:Canvas",
           "label": "194r",
@@ -298,6 +269,35 @@
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
                   "@id": "https://loris2.scta.info/cod-GcaZZZ/194r.jpg",
+                  "profile": "https://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://iiif.io/api/presentation/2/context.json",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/194v",
+          "@type": "sc:Canvas",
+          "label": "194v",
+          "height": 4119,
+          "width": 2484,
+          "images": [
+            {
+              "@context": "https://iiif.io/api/presentation/2/context.json",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/194v-image",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/194v",
+              "resource": {
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/194v",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 4119,
+                "width": 2484,
+                "service": {
+                  "@context": "https://iiif.io/api/image/2/context.json",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/194v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -364,35 +364,6 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/196v",
-          "@type": "sc:Canvas",
-          "label": "196v",
-          "height": 4119,
-          "width": 2484,
-          "images": [
-            {
-              "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/196v-image",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/196v",
-              "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/196v",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "height": 4119,
-                "width": 2484,
-                "service": {
-                  "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/196v.jpg",
-                  "profile": "https://iiif.io/api/image/2/level2.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "@context": "https://iiif.io/api/presentation/2/context.json",
           "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/196r",
           "@type": "sc:Canvas",
           "label": "196r",
@@ -414,6 +385,35 @@
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
                   "@id": "https://loris2.scta.info/cod-GcaZZZ/196r.jpg",
+                  "profile": "https://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://iiif.io/api/presentation/2/context.json",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/196v",
+          "@type": "sc:Canvas",
+          "label": "196v",
+          "height": 4119,
+          "width": 2484,
+          "images": [
+            {
+              "@context": "https://iiif.io/api/presentation/2/context.json",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/196v-image",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/196v",
+              "resource": {
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/196v",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 4119,
+                "width": 2484,
+                "service": {
+                  "@context": "https://iiif.io/api/image/2/context.json",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/196v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -538,35 +538,6 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/199v",
-          "@type": "sc:Canvas",
-          "label": "199v",
-          "height": 4119,
-          "width": 2484,
-          "images": [
-            {
-              "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/199v-image",
-              "@type": "oa:Annotation",
-              "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/199v",
-              "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/199v",
-                "@type": "dctypes:Image",
-                "format": "image/jpeg",
-                "height": 4119,
-                "width": 2484,
-                "service": {
-                  "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/199v.jpg",
-                  "profile": "https://iiif.io/api/image/2/level2.json"
-                }
-              }
-            }
-          ]
-        },
-        {
-          "@context": "https://iiif.io/api/presentation/2/context.json",
           "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/199r",
           "@type": "sc:Canvas",
           "label": "199r",
@@ -596,27 +567,27 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/200v",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/199v",
           "@type": "sc:Canvas",
-          "label": "200v",
+          "label": "199v",
           "height": 4119,
           "width": 2484,
           "images": [
             {
               "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/200v-image",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/199v-image",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/200v",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/199v",
               "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/200v",
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/199v",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "height": 4119,
                 "width": 2484,
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/200v.jpg",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/199v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -654,27 +625,27 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/201v",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/200v",
           "@type": "sc:Canvas",
-          "label": "201v",
+          "label": "200v",
           "height": 4119,
           "width": 2484,
           "images": [
             {
               "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/201v-image",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/200v-image",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/201v",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/200v",
               "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/201v",
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/200v",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "height": 4119,
                 "width": 2484,
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/201v.jpg",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/200v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -712,27 +683,27 @@
         },
         {
           "@context": "https://iiif.io/api/presentation/2/context.json",
-          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/202v",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/201v",
           "@type": "sc:Canvas",
-          "label": "202v",
+          "label": "201v",
           "height": 4119,
           "width": 2484,
           "images": [
             {
               "@context": "https://iiif.io/api/presentation/2/context.json",
-              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/202v-image",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/201v-image",
               "@type": "oa:Annotation",
               "motivation": "sc:painting",
-              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/202v",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/201v",
               "resource": {
-                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/202v",
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/201v",
                 "@type": "dctypes:Image",
                 "format": "image/jpeg",
                 "height": 4119,
                 "width": 2484,
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
-                  "@id": "https://loris2.scta.info/cod-GcaZZZ/202v.jpg",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/201v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
@@ -762,6 +733,35 @@
                 "service": {
                   "@context": "https://iiif.io/api/image/2/context.json",
                   "@id": "https://loris2.scta.info/cod-GcaZZZ/202r.jpg",
+                  "profile": "https://iiif.io/api/image/2/level2.json"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "@context": "https://iiif.io/api/presentation/2/context.json",
+          "@id": "https://scta.info/iiif/cod-GcaZZZ/canvas/202v",
+          "@type": "sc:Canvas",
+          "label": "202v",
+          "height": 4119,
+          "width": 2484,
+          "images": [
+            {
+              "@context": "https://iiif.io/api/presentation/2/context.json",
+              "@id": "https://scta.info/iiif/cod-GcaZZZ/annotation/202v-image",
+              "@type": "oa:Annotation",
+              "motivation": "sc:painting",
+              "on": "https://scta.info/iiif/cod-GcaZZZ/canvas/202v",
+              "resource": {
+                "@id": "https://scta.info/iiif/cod-GcaZZZ/res/202v",
+                "@type": "dctypes:Image",
+                "format": "image/jpeg",
+                "height": 4119,
+                "width": 2484,
+                "service": {
+                  "@context": "https://iiif.io/api/image/2/context.json",
+                  "@id": "https://loris2.scta.info/cod-GcaZZZ/202v.jpg",
                   "profile": "https://iiif.io/api/image/2/level2.json"
                 }
               }
