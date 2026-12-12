@@ -21,6 +21,7 @@
           if manifest ever works, coordinates will likely need to be converted from pdf to canvas coords -->
         <canvasBase>https://scta.info/iiif/cod-MkL9py/canvas/</canvasBase>
         <manifestOfficial>https://scta.info/iiif/codex/cod-MkL9py/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
       </item>
     </hasItems>
   </head>
