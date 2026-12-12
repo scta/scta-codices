@@ -22,6 +22,7 @@
         <canvasBase>https://scta.info/iiif/Basel1586/canvas/</canvasBase>
         <!-- google books link: https://books.google.com/books?id=IIFJAAAAcAAJ -->
         <manifestOfficial>https://scta.info/iiif/codex/Basel1586/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
       </item>
     </hasItems>
   </head>

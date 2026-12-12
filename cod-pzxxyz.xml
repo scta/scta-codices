@@ -13,6 +13,7 @@
         <libraryRecord>https://findingaids.library.nyu.edu/fales/mss_535/images/mkkwhjq3/</libraryRecord>
         <canvasBase>https://scta.info/iiif/cod-pzxxyz/canvas/</canvasBase>
         <manifestOfficial>https://scta.info/iiif/cod-pzxxyz/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
       </item>
     </hasItems>
   </head>

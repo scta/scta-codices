@@ -14,6 +14,7 @@
         <shortid>cod-in4can/item1</shortid>
         <canvasBase>https://scta.info/iiif/cod-in4can/canvas/</canvasBase>
         <manifestOfficial>https://scta.info/iiif/codex/cod-in4can/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
         <!--https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10144637/manifest-->
 
       </item>

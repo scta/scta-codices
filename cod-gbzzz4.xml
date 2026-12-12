@@ -22,6 +22,7 @@
         <canvasBase>https://scta.info/iiif/cod-gbzzz4/canvas/</canvasBase>
         <!--<manifestOfficial>https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb11231828/manifest</manifestOfficial>-->
         <manifestOfficial>https://scta.info/iiif/codex/cod-gbzzz4/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
         <!-- 2026-12-12: BSB replaced its images after the coordinates were made, so line and image no longer aligned;
           SCTA manifest with the images the coordinates were made on, on the SCTA's Loris server -->
       </item>

@@ -21,6 +21,7 @@
         -->
         <canvasBase>https://scta.info/iiif/cod-d04s02/canvas/</canvasBase>
         <manifestOfficial>https://scta.info/iiif/codex/cod-d04s02/manifest</manifestOfficial>
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
       </item>
     </hasItems>
   </head>

@@ -17,7 +17,7 @@
         <!--<manifestOfficial>https://api.digitale-sammlungen.de/iiif/presentation/v2/bsb10148043/manifest</manifestOfficial>-->
         <canvasBase>https://scta.info/iiif/cod-jay12a/canvas/</canvasBase>
         <manifestOfficial>https://scta.info/iiif/codex/cod-jay12a/manifest</manifestOfficial>
-        <!-- images not yet deposited in bkup archive -->
+        <!-- 2026-12-12: images deposited in scta-codex-images -->
       </item>
     </hasItems>
   </head>
