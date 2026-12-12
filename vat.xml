@@ -10,7 +10,7 @@
     <hasItems>
       <item>
         <canonical>true</canonical>
-        <shortid>vatlat4284/item1</shortid>
+        <shortid>vat/item1</shortid>
         <holdingInstitution>http://scta.info/resource/I-i9ujd3</holdingInstitution>
         <canvasBase>http://scta.info/iiif/vat/canvas/</canvasBase>
         <manifestOfficial/>
@@ -22,7 +22,7 @@
       <shortid>vat/1r</shortid>
       <label>1r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/1r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V1r</canvasslug>
@@ -33,7 +33,7 @@
       <shortid>vat/1v</shortid>
       <label>1v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/1v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V1v</canvasslug>
@@ -44,7 +44,7 @@
       <shortid>vat/2r</shortid>
       <label>2r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/2r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V2r</canvasslug>
@@ -55,7 +55,7 @@
       <shortid>vat/2v</shortid>
       <label>2v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/2v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V2v</canvasslug>
@@ -66,7 +66,7 @@
       <shortid>vat/3r</shortid>
       <label>3r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/3r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V3r</canvasslug>
@@ -77,7 +77,7 @@
       <shortid>vat/3v</shortid>
       <label>3v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/3v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V3v</canvasslug>
@@ -88,7 +88,7 @@
       <shortid>vat/4r</shortid>
       <label>4r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/4r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V4r</canvasslug>
@@ -99,7 +99,7 @@
       <shortid>vat/4v</shortid>
       <label>4v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/4v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V4v</canvasslug>
@@ -110,7 +110,7 @@
       <shortid>vat/5r</shortid>
       <label>5r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/5r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V5r</canvasslug>
@@ -121,7 +121,7 @@
       <shortid>vat/5v</shortid>
       <label>5v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/5v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V5v</canvasslug>
@@ -132,7 +132,7 @@
       <shortid>vat/6r</shortid>
       <label>6r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/6r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V6r</canvasslug>
@@ -143,7 +143,7 @@
       <shortid>vat/6v</shortid>
       <label>6v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/6v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V6v</canvasslug>
@@ -154,7 +154,7 @@
       <shortid>vat/7r</shortid>
       <label>7r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/7r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V7r</canvasslug>
@@ -165,7 +165,7 @@
       <shortid>vat/7v</shortid>
       <label>7v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/7v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V7v</canvasslug>
@@ -176,7 +176,7 @@
       <shortid>vat/8r</shortid>
       <label>8r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/8r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V8r</canvasslug>
@@ -187,7 +187,7 @@
       <shortid>vat/8v</shortid>
       <label>8v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/8v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V8v</canvasslug>
@@ -198,7 +198,7 @@
       <shortid>vat/9r</shortid>
       <label>9r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/9r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V9r</canvasslug>
@@ -209,7 +209,7 @@
       <shortid>vat/9v</shortid>
       <label>9v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/9v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V9v</canvasslug>
@@ -220,7 +220,7 @@
       <shortid>vat/10r</shortid>
       <label>10r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/10r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V10r</canvasslug>
@@ -231,7 +231,7 @@
       <shortid>vat/10v</shortid>
       <label>10v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/10v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V10v</canvasslug>
@@ -242,7 +242,7 @@
       <shortid>vat/11r</shortid>
       <label>11r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/11r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V11r</canvasslug>
@@ -253,7 +253,7 @@
       <shortid>vat/11v</shortid>
       <label>11v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/11v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V11v</canvasslug>
@@ -264,7 +264,7 @@
       <shortid>vat/12r</shortid>
       <label>12r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/12r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V12r</canvasslug>
@@ -275,7 +275,7 @@
       <shortid>vat/12v</shortid>
       <label>12v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/12v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V12v</canvasslug>
@@ -286,7 +286,7 @@
       <shortid>vat/13r</shortid>
       <label>13r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/13r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V13r</canvasslug>
@@ -297,7 +297,7 @@
       <shortid>vat/13v</shortid>
       <label>13v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/13v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V13v</canvasslug>
@@ -308,7 +308,7 @@
       <shortid>vat/14r</shortid>
       <label>14r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/14r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V14r</canvasslug>
@@ -319,7 +319,7 @@
       <shortid>vat/14v</shortid>
       <label>14v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/14v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V14v</canvasslug>
@@ -330,7 +330,7 @@
       <shortid>vat/15r</shortid>
       <label>15r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/15r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V15r</canvasslug>
@@ -341,7 +341,7 @@
       <shortid>vat/15v</shortid>
       <label>15v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/15v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V15v</canvasslug>
@@ -352,7 +352,7 @@
       <shortid>vat/16r</shortid>
       <label>16r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/16r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V16r</canvasslug>
@@ -363,7 +363,7 @@
       <shortid>vat/16v</shortid>
       <label>16v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/16v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V16v</canvasslug>
@@ -374,7 +374,7 @@
       <shortid>vat/17r</shortid>
       <label>17r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/17r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V17r</canvasslug>
@@ -385,7 +385,7 @@
       <shortid>vat/17v</shortid>
       <label>17v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/17v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V17v</canvasslug>
@@ -396,7 +396,7 @@
       <shortid>vat/18r</shortid>
       <label>18r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/18r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V18r</canvasslug>
@@ -407,7 +407,7 @@
       <shortid>vat/18v</shortid>
       <label>18v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/18v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V18v</canvasslug>
@@ -418,7 +418,7 @@
       <shortid>vat/19r</shortid>
       <label>19r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/19r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V19r</canvasslug>
@@ -429,7 +429,7 @@
       <shortid>vat/19v</shortid>
       <label>19v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/19v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V19v</canvasslug>
@@ -440,7 +440,7 @@
       <shortid>vat/20r</shortid>
       <label>20r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/20r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V20r</canvasslug>
@@ -451,7 +451,7 @@
       <shortid>vat/20v</shortid>
       <label>20v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/20v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V20v</canvasslug>
@@ -462,7 +462,7 @@
       <shortid>vat/21r</shortid>
       <label>21r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/21r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V21r</canvasslug>
@@ -473,7 +473,7 @@
       <shortid>vat/21v</shortid>
       <label>21v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/21v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V21v</canvasslug>
@@ -484,7 +484,7 @@
       <shortid>vat/22r</shortid>
       <label>22r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/22r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V22r</canvasslug>
@@ -495,7 +495,7 @@
       <shortid>vat/22v</shortid>
       <label>22v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/22v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V22v</canvasslug>
@@ -506,7 +506,7 @@
       <shortid>vat/23r</shortid>
       <label>23r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/23r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V23r</canvasslug>
@@ -517,7 +517,7 @@
       <shortid>vat/23v</shortid>
       <label>23v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/23v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V23v</canvasslug>
@@ -528,7 +528,7 @@
       <shortid>vat/24r</shortid>
       <label>24r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/24r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V24r</canvasslug>
@@ -539,7 +539,7 @@
       <shortid>vat/24v</shortid>
       <label>24v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/24v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V24v</canvasslug>
@@ -550,7 +550,7 @@
       <shortid>vat/25r</shortid>
       <label>25r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/25r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V25r</canvasslug>
@@ -561,7 +561,7 @@
       <shortid>vat/25v</shortid>
       <label>25v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/25v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V25v</canvasslug>
@@ -572,7 +572,7 @@
       <shortid>vat/26r</shortid>
       <label>26r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/26r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V26r</canvasslug>
@@ -583,7 +583,7 @@
       <shortid>vat/26v</shortid>
       <label>26v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/26v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V26v</canvasslug>
@@ -594,7 +594,7 @@
       <shortid>vat/27r</shortid>
       <label>27r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/27r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V27r</canvasslug>
@@ -605,7 +605,7 @@
       <shortid>vat/27v</shortid>
       <label>27v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/27v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V27v</canvasslug>
@@ -616,7 +616,7 @@
       <shortid>vat/28r</shortid>
       <label>28r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/28r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V28r</canvasslug>
@@ -627,7 +627,7 @@
       <shortid>vat/28v</shortid>
       <label>28v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/28v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V28v</canvasslug>
@@ -638,7 +638,7 @@
       <shortid>vat/29r</shortid>
       <label>29r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/29r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V29r</canvasslug>
@@ -649,7 +649,7 @@
       <shortid>vat/29v</shortid>
       <label>29v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/29v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V29v</canvasslug>
@@ -660,7 +660,7 @@
       <shortid>vat/30r</shortid>
       <label>30r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/30r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V30r</canvasslug>
@@ -671,7 +671,7 @@
       <shortid>vat/30v</shortid>
       <label>30v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/30v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V30v</canvasslug>
@@ -682,7 +682,7 @@
       <shortid>vat/31r</shortid>
       <label>31r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/31r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V31r</canvasslug>
@@ -693,7 +693,7 @@
       <shortid>vat/31v</shortid>
       <label>31v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/31v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V31v</canvasslug>
@@ -704,7 +704,7 @@
       <shortid>vat/32r</shortid>
       <label>32r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/32r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V32r</canvasslug>
@@ -715,7 +715,7 @@
       <shortid>vat/32v</shortid>
       <label>32v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/32v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V32v</canvasslug>
@@ -726,7 +726,7 @@
       <shortid>vat/33r</shortid>
       <label>33r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/33r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V33r</canvasslug>
@@ -737,7 +737,7 @@
       <shortid>vat/33v</shortid>
       <label>33v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/33v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V33v</canvasslug>
@@ -748,7 +748,7 @@
       <shortid>vat/34r</shortid>
       <label>34r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/34r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V34r</canvasslug>
@@ -759,7 +759,7 @@
       <shortid>vat/34v</shortid>
       <label>34v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/34v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V34v</canvasslug>
@@ -770,7 +770,7 @@
       <shortid>vat/35r</shortid>
       <label>35r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/35r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V35r</canvasslug>
@@ -781,7 +781,7 @@
       <shortid>vat/35v</shortid>
       <label>35v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/35v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V35v</canvasslug>
@@ -792,7 +792,7 @@
       <shortid>vat/36r</shortid>
       <label>36r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/36r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V36r</canvasslug>
@@ -803,7 +803,7 @@
       <shortid>vat/36v</shortid>
       <label>36v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/36v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V36v</canvasslug>
@@ -814,7 +814,7 @@
       <shortid>vat/37r</shortid>
       <label>37r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/37r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V37r</canvasslug>
@@ -825,7 +825,7 @@
       <shortid>vat/37v</shortid>
       <label>37v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/37v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V37v</canvasslug>
@@ -836,7 +836,7 @@
       <shortid>vat/38r</shortid>
       <label>38r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/38r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V38r</canvasslug>
@@ -847,7 +847,7 @@
       <shortid>vat/38v</shortid>
       <label>38v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/38v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V38v</canvasslug>
@@ -858,7 +858,7 @@
       <shortid>vat/39r</shortid>
       <label>39r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/39r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V39r</canvasslug>
@@ -869,7 +869,7 @@
       <shortid>vat/39v</shortid>
       <label>39v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/39v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V39v</canvasslug>
@@ -880,7 +880,7 @@
       <shortid>vat/40r</shortid>
       <label>40r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/40r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V40r</canvasslug>
@@ -891,7 +891,7 @@
       <shortid>vat/40v</shortid>
       <label>40v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/40v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V40v</canvasslug>
@@ -902,7 +902,7 @@
       <shortid>vat/41r</shortid>
       <label>41r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/41r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V41r</canvasslug>
@@ -913,7 +913,7 @@
       <shortid>vat/41v</shortid>
       <label>41v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/41v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V41v</canvasslug>
@@ -924,7 +924,7 @@
       <shortid>vat/42r</shortid>
       <label>42r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/42r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V42r</canvasslug>
@@ -935,7 +935,7 @@
       <shortid>vat/42v</shortid>
       <label>42v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/42v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V42v</canvasslug>
@@ -946,7 +946,7 @@
       <shortid>vat/43r</shortid>
       <label>43r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/43r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V43r</canvasslug>
@@ -957,7 +957,7 @@
       <shortid>vat/43v</shortid>
       <label>43v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/43v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V43v</canvasslug>
@@ -968,7 +968,7 @@
       <shortid>vat/44r</shortid>
       <label>44r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/44r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V44r</canvasslug>
@@ -979,7 +979,7 @@
       <shortid>vat/44v</shortid>
       <label>44v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/44v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V44v</canvasslug>
@@ -990,7 +990,7 @@
       <shortid>vat/45r</shortid>
       <label>45r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/45r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V45r</canvasslug>
@@ -1001,7 +1001,7 @@
       <shortid>vat/45v</shortid>
       <label>45v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/45v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V45v</canvasslug>
@@ -1012,7 +1012,7 @@
       <shortid>vat/46r</shortid>
       <label>46r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/46r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V46r</canvasslug>
@@ -1023,7 +1023,7 @@
       <shortid>vat/46v</shortid>
       <label>46v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/46v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V46v</canvasslug>
@@ -1034,7 +1034,7 @@
       <shortid>vat/47r</shortid>
       <label>47r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/47r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V47r</canvasslug>
@@ -1045,7 +1045,7 @@
       <shortid>vat/47v</shortid>
       <label>47v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/47v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V47v</canvasslug>
@@ -1056,7 +1056,7 @@
       <shortid>vat/48r</shortid>
       <label>48r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/48r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V48r</canvasslug>
@@ -1067,7 +1067,7 @@
       <shortid>vat/48v</shortid>
       <label>48v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/48v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V48v</canvasslug>
@@ -1078,7 +1078,7 @@
       <shortid>vat/49r</shortid>
       <label>49r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/49r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V49r</canvasslug>
@@ -1089,7 +1089,7 @@
       <shortid>vat/49v</shortid>
       <label>49v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/49v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V49v</canvasslug>
@@ -1100,7 +1100,7 @@
       <shortid>vat/50r</shortid>
       <label>50r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/50r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V50r</canvasslug>
@@ -1111,7 +1111,7 @@
       <shortid>vat/50v</shortid>
       <label>50v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/50v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V50v</canvasslug>
@@ -1122,7 +1122,7 @@
       <shortid>vat/51r</shortid>
       <label>51r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/51r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V51r</canvasslug>
@@ -1133,7 +1133,7 @@
       <shortid>vat/51v</shortid>
       <label>51v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/51v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V51v</canvasslug>
@@ -1144,7 +1144,7 @@
       <shortid>vat/52r</shortid>
       <label>52r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/52r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V52r</canvasslug>
@@ -1155,7 +1155,7 @@
       <shortid>vat/52v</shortid>
       <label>52v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/52v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V52v</canvasslug>
@@ -1166,7 +1166,7 @@
       <shortid>vat/53r</shortid>
       <label>53r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/53r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V53r</canvasslug>
@@ -1177,7 +1177,7 @@
       <shortid>vat/53v</shortid>
       <label>53v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/53v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V53v</canvasslug>
@@ -1188,7 +1188,7 @@
       <shortid>vat/54r</shortid>
       <label>54r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/54r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V54r</canvasslug>
@@ -1199,7 +1199,7 @@
       <shortid>vat/54v</shortid>
       <label>54v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/54v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V54v</canvasslug>
@@ -1210,7 +1210,7 @@
       <shortid>vat/55r</shortid>
       <label>55r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/55r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V55r</canvasslug>
@@ -1221,7 +1221,7 @@
       <shortid>vat/55v</shortid>
       <label>55v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/55v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V55v</canvasslug>
@@ -1232,7 +1232,7 @@
       <shortid>vat/56r</shortid>
       <label>56r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/56r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V56r</canvasslug>
@@ -1243,7 +1243,7 @@
       <shortid>vat/56v</shortid>
       <label>56v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/56v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V56v</canvasslug>
@@ -1254,7 +1254,7 @@
       <shortid>vat/57r</shortid>
       <label>57r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/57r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V57r</canvasslug>
@@ -1265,7 +1265,7 @@
       <shortid>vat/57v</shortid>
       <label>57v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/57v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V57v</canvasslug>
@@ -1276,7 +1276,7 @@
       <shortid>vat/58r</shortid>
       <label>58r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/58r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V58r</canvasslug>
@@ -1287,7 +1287,7 @@
       <shortid>vat/58v</shortid>
       <label>58v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/58v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V58v</canvasslug>
@@ -1298,7 +1298,7 @@
       <shortid>vat/59r</shortid>
       <label>59r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/59r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V59r</canvasslug>
@@ -1309,7 +1309,7 @@
       <shortid>vat/59v</shortid>
       <label>59v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/59v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V59v</canvasslug>
@@ -1320,7 +1320,7 @@
       <shortid>vat/60r</shortid>
       <label>60r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/60r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V60r</canvasslug>
@@ -1331,7 +1331,7 @@
       <shortid>vat/60v</shortid>
       <label>60v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/60v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V60v</canvasslug>
@@ -1342,7 +1342,7 @@
       <shortid>vat/61r</shortid>
       <label>61r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/61r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V61r</canvasslug>
@@ -1353,7 +1353,7 @@
       <shortid>vat/61v</shortid>
       <label>61v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/61v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V61v</canvasslug>
@@ -1364,7 +1364,7 @@
       <shortid>vat/62r</shortid>
       <label>62r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/62r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V62r</canvasslug>
@@ -1375,7 +1375,7 @@
       <shortid>vat/62v</shortid>
       <label>62v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/62v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V62v</canvasslug>
@@ -1386,7 +1386,7 @@
       <shortid>vat/63r</shortid>
       <label>63r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/63r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V63r</canvasslug>
@@ -1397,7 +1397,7 @@
       <shortid>vat/63v</shortid>
       <label>63v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/63v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V63v</canvasslug>
@@ -1408,7 +1408,7 @@
       <shortid>vat/64r</shortid>
       <label>64r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/64r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V64r</canvasslug>
@@ -1419,7 +1419,7 @@
       <shortid>vat/64v</shortid>
       <label>64v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/64v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V64v</canvasslug>
@@ -1430,7 +1430,7 @@
       <shortid>vat/65r</shortid>
       <label>65r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/65r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V65r</canvasslug>
@@ -1441,7 +1441,7 @@
       <shortid>vat/65v</shortid>
       <label>65v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/65v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V65v</canvasslug>
@@ -1452,7 +1452,7 @@
       <shortid>vat/66r</shortid>
       <label>66r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/66r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V66r</canvasslug>
@@ -1463,7 +1463,7 @@
       <shortid>vat/66v</shortid>
       <label>66v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/66v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V66v</canvasslug>
@@ -1474,7 +1474,7 @@
       <shortid>vat/67r</shortid>
       <label>67r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/67r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V67r</canvasslug>
@@ -1485,7 +1485,7 @@
       <shortid>vat/67v</shortid>
       <label>67v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/67v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V67v</canvasslug>
@@ -1496,7 +1496,7 @@
       <shortid>vat/68r</shortid>
       <label>68r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/68r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V68r</canvasslug>
@@ -1507,7 +1507,7 @@
       <shortid>vat/68v</shortid>
       <label>68v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/68v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V68v</canvasslug>
@@ -1518,7 +1518,7 @@
       <shortid>vat/69r</shortid>
       <label>69r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/69r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V69r</canvasslug>
@@ -1529,7 +1529,7 @@
       <shortid>vat/69v</shortid>
       <label>69v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/69v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V69v</canvasslug>
@@ -1540,7 +1540,7 @@
       <shortid>vat/70r</shortid>
       <label>70r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/70r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V70r</canvasslug>
@@ -1551,7 +1551,7 @@
       <shortid>vat/70v</shortid>
       <label>70v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/70v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V70v</canvasslug>
@@ -1562,7 +1562,7 @@
       <shortid>vat/71r</shortid>
       <label>71r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/71r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V71r</canvasslug>
@@ -1573,7 +1573,7 @@
       <shortid>vat/71v</shortid>
       <label>71v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/71v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V71v</canvasslug>
@@ -1584,7 +1584,7 @@
       <shortid>vat/72r</shortid>
       <label>72r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/72r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V72r</canvasslug>
@@ -1595,7 +1595,7 @@
       <shortid>vat/72v</shortid>
       <label>72v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/72v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V72v</canvasslug>
@@ -1606,7 +1606,7 @@
       <shortid>vat/73r</shortid>
       <label>73r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/73r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V73r</canvasslug>
@@ -1617,7 +1617,7 @@
       <shortid>vat/73v</shortid>
       <label>73v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/73v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V73v</canvasslug>
@@ -1628,7 +1628,7 @@
       <shortid>vat/74r</shortid>
       <label>74r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/74r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V74r</canvasslug>
@@ -1639,7 +1639,7 @@
       <shortid>vat/74v</shortid>
       <label>74v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/74v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V74v</canvasslug>
@@ -1650,7 +1650,7 @@
       <shortid>vat/75r</shortid>
       <label>75r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/75r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V75r</canvasslug>
@@ -1661,7 +1661,7 @@
       <shortid>vat/75v</shortid>
       <label>75v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/75v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V75v</canvasslug>
@@ -1672,7 +1672,7 @@
       <shortid>vat/76r</shortid>
       <label>76r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/76r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V76r</canvasslug>
@@ -1683,7 +1683,7 @@
       <shortid>vat/76v</shortid>
       <label>76v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/76v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V76v</canvasslug>
@@ -1694,7 +1694,7 @@
       <shortid>vat/77r</shortid>
       <label>77r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/77r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V77r</canvasslug>
@@ -1705,7 +1705,7 @@
       <shortid>vat/77v</shortid>
       <label>77v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/77v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V77v</canvasslug>
@@ -1716,7 +1716,7 @@
       <shortid>vat/78r</shortid>
       <label>78r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/78r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V78r</canvasslug>
@@ -1727,7 +1727,7 @@
       <shortid>vat/78v</shortid>
       <label>78v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/78v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V78v</canvasslug>
@@ -1738,7 +1738,7 @@
       <shortid>vat/79r</shortid>
       <label>79r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/79r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V79r</canvasslug>
@@ -1749,7 +1749,7 @@
       <shortid>vat/79v</shortid>
       <label>79v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/79v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V79v</canvasslug>
@@ -1760,7 +1760,7 @@
       <shortid>vat/80r</shortid>
       <label>80r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/80r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V80r</canvasslug>
@@ -1771,7 +1771,7 @@
       <shortid>vat/80v</shortid>
       <label>80v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/80v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V80v</canvasslug>
@@ -1782,7 +1782,7 @@
       <shortid>vat/81r</shortid>
       <label>81r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/81r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V81r</canvasslug>
@@ -1793,7 +1793,7 @@
       <shortid>vat/81v</shortid>
       <label>81v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/81v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V81v</canvasslug>
@@ -1804,7 +1804,7 @@
       <shortid>vat/82r</shortid>
       <label>82r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/82r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V82r</canvasslug>
@@ -1815,7 +1815,7 @@
       <shortid>vat/82v</shortid>
       <label>82v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/82v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V82v</canvasslug>
@@ -1826,7 +1826,7 @@
       <shortid>vat/83r</shortid>
       <label>83r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/83r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V83r</canvasslug>
@@ -1837,7 +1837,7 @@
       <shortid>vat/83v</shortid>
       <label>83v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/83v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V83v</canvasslug>
@@ -1848,7 +1848,7 @@
       <shortid>vat/84r</shortid>
       <label>84r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/84r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V84r</canvasslug>
@@ -1859,7 +1859,7 @@
       <shortid>vat/84v</shortid>
       <label>84v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/84v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V84v</canvasslug>
@@ -1870,7 +1870,7 @@
       <shortid>vat/85r</shortid>
       <label>85r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/85r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V85r</canvasslug>
@@ -1881,7 +1881,7 @@
       <shortid>vat/85v</shortid>
       <label>85v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/85v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V85v</canvasslug>
@@ -1892,7 +1892,7 @@
       <shortid>vat/86r</shortid>
       <label>86r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/86r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V86r</canvasslug>
@@ -1903,7 +1903,7 @@
       <shortid>vat/86v</shortid>
       <label>86v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/86v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V86v</canvasslug>
@@ -1914,7 +1914,7 @@
       <shortid>vat/87r</shortid>
       <label>87r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/87r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V87r</canvasslug>
@@ -1925,7 +1925,7 @@
       <shortid>vat/87v</shortid>
       <label>87v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/87v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V87v</canvasslug>
@@ -1936,7 +1936,7 @@
       <shortid>vat/88r</shortid>
       <label>88r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/88r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V88r</canvasslug>
@@ -1947,7 +1947,7 @@
       <shortid>vat/88v</shortid>
       <label>88v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/88v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V88v</canvasslug>
@@ -1958,7 +1958,7 @@
       <shortid>vat/89r</shortid>
       <label>89r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/89r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V89r</canvasslug>
@@ -1969,7 +1969,7 @@
       <shortid>vat/89v</shortid>
       <label>89v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/89v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V89v</canvasslug>
@@ -1980,7 +1980,7 @@
       <shortid>vat/90r</shortid>
       <label>90r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/90r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V90r</canvasslug>
@@ -1991,7 +1991,7 @@
       <shortid>vat/90v</shortid>
       <label>90v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/90v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V90v</canvasslug>
@@ -2002,7 +2002,7 @@
       <shortid>vat/91r</shortid>
       <label>91r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/91r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V91r</canvasslug>
@@ -2013,7 +2013,7 @@
       <shortid>vat/91v</shortid>
       <label>91v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/91v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V91v</canvasslug>
@@ -2024,7 +2024,7 @@
       <shortid>vat/92r</shortid>
       <label>92r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/92r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V92r</canvasslug>
@@ -2035,7 +2035,7 @@
       <shortid>vat/92v</shortid>
       <label>92v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/92v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V92v</canvasslug>
@@ -2046,7 +2046,7 @@
       <shortid>vat/93r</shortid>
       <label>93r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/93r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V93r</canvasslug>
@@ -2057,7 +2057,7 @@
       <shortid>vat/93v</shortid>
       <label>93v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/93v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V93v</canvasslug>
@@ -2068,7 +2068,7 @@
       <shortid>vat/94r</shortid>
       <label>94r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/94r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V94r</canvasslug>
@@ -2079,7 +2079,7 @@
       <shortid>vat/94v</shortid>
       <label>94v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/94v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V94v</canvasslug>
@@ -2090,7 +2090,7 @@
       <shortid>vat/95r</shortid>
       <label>95r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/95r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V95r</canvasslug>
@@ -2101,7 +2101,7 @@
       <shortid>vat/95v</shortid>
       <label>95v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/95v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V95v</canvasslug>
@@ -2112,7 +2112,7 @@
       <shortid>vat/96r</shortid>
       <label>96r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/96r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V96r</canvasslug>
@@ -2123,7 +2123,7 @@
       <shortid>vat/96v</shortid>
       <label>96v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/96v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V96v</canvasslug>
@@ -2134,7 +2134,7 @@
       <shortid>vat/97r</shortid>
       <label>97r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/97r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V97r</canvasslug>
@@ -2145,7 +2145,7 @@
       <shortid>vat/97v</shortid>
       <label>97v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/97v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V97v</canvasslug>
@@ -2156,7 +2156,7 @@
       <shortid>vat/98r</shortid>
       <label>98r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/98r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V98r</canvasslug>
@@ -2167,7 +2167,7 @@
       <shortid>vat/98v</shortid>
       <label>98v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/98v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V98v</canvasslug>
@@ -2178,7 +2178,7 @@
       <shortid>vat/99r</shortid>
       <label>99r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/99r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V99r</canvasslug>
@@ -2189,7 +2189,7 @@
       <shortid>vat/99v</shortid>
       <label>99v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/99v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V99v</canvasslug>
@@ -2200,7 +2200,7 @@
       <shortid>vat/100r</shortid>
       <label>100r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/100r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V100r</canvasslug>
@@ -2211,7 +2211,7 @@
       <shortid>vat/100v</shortid>
       <label>100v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/100v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V100v</canvasslug>
@@ -2222,7 +2222,7 @@
       <shortid>vat/101r</shortid>
       <label>101r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/101r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V101r</canvasslug>
@@ -2233,7 +2233,7 @@
       <shortid>vat/101v</shortid>
       <label>101v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/101v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V101v</canvasslug>
@@ -2244,7 +2244,7 @@
       <shortid>vat/102r</shortid>
       <label>102r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/102r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V102r</canvasslug>
@@ -2255,7 +2255,7 @@
       <shortid>vat/102v</shortid>
       <label>102v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/102v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V102v</canvasslug>
@@ -2266,7 +2266,7 @@
       <shortid>vat/103r</shortid>
       <label>103r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/103r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V103r</canvasslug>
@@ -2277,7 +2277,7 @@
       <shortid>vat/103v</shortid>
       <label>103v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/103v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V103v</canvasslug>
@@ -2288,7 +2288,7 @@
       <shortid>vat/104r</shortid>
       <label>104r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/104r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V104r</canvasslug>
@@ -2299,7 +2299,7 @@
       <shortid>vat/104v</shortid>
       <label>104v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/104v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V104v</canvasslug>
@@ -2310,7 +2310,7 @@
       <shortid>vat/105r</shortid>
       <label>105r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/105r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V105r</canvasslug>
@@ -2321,7 +2321,7 @@
       <shortid>vat/105v</shortid>
       <label>105v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/105v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V105v</canvasslug>
@@ -2332,7 +2332,7 @@
       <shortid>vat/106r</shortid>
       <label>106r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/106r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V106r</canvasslug>
@@ -2343,7 +2343,7 @@
       <shortid>vat/106v</shortid>
       <label>106v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/106v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V106v</canvasslug>
@@ -2354,7 +2354,7 @@
       <shortid>vat/107r</shortid>
       <label>107r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/107r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V107r</canvasslug>
@@ -2365,7 +2365,7 @@
       <shortid>vat/107v</shortid>
       <label>107v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/107v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V107v</canvasslug>
@@ -2376,7 +2376,7 @@
       <shortid>vat/108r</shortid>
       <label>108r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/108r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V108r</canvasslug>
@@ -2387,7 +2387,7 @@
       <shortid>vat/108v</shortid>
       <label>108v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/108v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V108v</canvasslug>
@@ -2398,7 +2398,7 @@
       <shortid>vat/109r</shortid>
       <label>109r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/109r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V109r</canvasslug>
@@ -2409,7 +2409,7 @@
       <shortid>vat/109v</shortid>
       <label>109v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/109v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V109v</canvasslug>
@@ -2420,7 +2420,7 @@
       <shortid>vat/110r</shortid>
       <label>110r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/110r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V110r</canvasslug>
@@ -2431,7 +2431,7 @@
       <shortid>vat/110v</shortid>
       <label>110v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/110v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V110v</canvasslug>
@@ -2442,7 +2442,7 @@
       <shortid>vat/111r</shortid>
       <label>111r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/111r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V111r</canvasslug>
@@ -2453,7 +2453,7 @@
       <shortid>vat/111v</shortid>
       <label>111v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/111v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V111v</canvasslug>
@@ -2464,7 +2464,7 @@
       <shortid>vat/112r</shortid>
       <label>112r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/112r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V112r</canvasslug>
@@ -2475,7 +2475,7 @@
       <shortid>vat/112v</shortid>
       <label>112v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/112v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V112v</canvasslug>
@@ -2486,7 +2486,7 @@
       <shortid>vat/113r</shortid>
       <label>113r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/113r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V113r</canvasslug>
@@ -2497,7 +2497,7 @@
       <shortid>vat/113v</shortid>
       <label>113v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/113v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V113v</canvasslug>
@@ -2508,7 +2508,7 @@
       <shortid>vat/114r</shortid>
       <label>114r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/114r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V114r</canvasslug>
@@ -2519,7 +2519,7 @@
       <shortid>vat/114v</shortid>
       <label>114v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/114v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V114v</canvasslug>
@@ -2530,7 +2530,7 @@
       <shortid>vat/115r</shortid>
       <label>115r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/115r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V115r</canvasslug>
@@ -2541,7 +2541,7 @@
       <shortid>vat/115v</shortid>
       <label>115v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/115v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V115v</canvasslug>
@@ -2552,7 +2552,7 @@
       <shortid>vat/116r</shortid>
       <label>116r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/116r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V116r</canvasslug>
@@ -2563,7 +2563,7 @@
       <shortid>vat/116v</shortid>
       <label>116v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/116v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V116v</canvasslug>
@@ -2574,7 +2574,7 @@
       <shortid>vat/117r</shortid>
       <label>117r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/117r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V117r</canvasslug>
@@ -2585,7 +2585,7 @@
       <shortid>vat/117v</shortid>
       <label>117v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/117v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V117v</canvasslug>
@@ -2596,7 +2596,7 @@
       <shortid>vat/118r</shortid>
       <label>118r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/118r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V118r</canvasslug>
@@ -2607,7 +2607,7 @@
       <shortid>vat/118v</shortid>
       <label>118v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/118v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V118v</canvasslug>
@@ -2618,7 +2618,7 @@
       <shortid>vat/119r</shortid>
       <label>119r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/119r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V119r</canvasslug>
@@ -2629,7 +2629,7 @@
       <shortid>vat/119v</shortid>
       <label>119v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/119v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V119v</canvasslug>
@@ -2640,7 +2640,7 @@
       <shortid>vat/120r</shortid>
       <label>120r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/120r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V120r</canvasslug>
@@ -2651,7 +2651,7 @@
       <shortid>vat/120v</shortid>
       <label>120v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/120v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V120v</canvasslug>
@@ -2662,7 +2662,7 @@
       <shortid>vat/121r</shortid>
       <label>121r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/121r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V121r</canvasslug>
@@ -2673,7 +2673,7 @@
       <shortid>vat/121v</shortid>
       <label>121v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/121v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V121v</canvasslug>
@@ -2684,7 +2684,7 @@
       <shortid>vat/122r</shortid>
       <label>122r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/122r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V122r</canvasslug>
@@ -2695,7 +2695,7 @@
       <shortid>vat/122v</shortid>
       <label>122v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/122v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V122v</canvasslug>
@@ -2706,7 +2706,7 @@
       <shortid>vat/123r</shortid>
       <label>123r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/123r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V123r</canvasslug>
@@ -2717,7 +2717,7 @@
       <shortid>vat/123v</shortid>
       <label>123v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/123v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V123v</canvasslug>
@@ -2728,7 +2728,7 @@
       <shortid>vat/124r</shortid>
       <label>124r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/124r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V124r</canvasslug>
@@ -2739,7 +2739,7 @@
       <shortid>vat/124v</shortid>
       <label>124v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/124v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V124v</canvasslug>
@@ -2750,7 +2750,7 @@
       <shortid>vat/125r</shortid>
       <label>125r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/125r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V125r</canvasslug>
@@ -2761,7 +2761,7 @@
       <shortid>vat/125v</shortid>
       <label>125v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/125v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V125v</canvasslug>
@@ -2772,7 +2772,7 @@
       <shortid>vat/126r</shortid>
       <label>126r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/126r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V126r</canvasslug>
@@ -2783,7 +2783,7 @@
       <shortid>vat/126v</shortid>
       <label>126v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/126v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V126v</canvasslug>
@@ -2794,7 +2794,7 @@
       <shortid>vat/127r</shortid>
       <label>127r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/127r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V127r</canvasslug>
@@ -2805,7 +2805,7 @@
       <shortid>vat/127v</shortid>
       <label>127v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/127v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V127v</canvasslug>
@@ -2816,7 +2816,7 @@
       <shortid>vat/128r</shortid>
       <label>128r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/128r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V128r</canvasslug>
@@ -2827,7 +2827,7 @@
       <shortid>vat/128v</shortid>
       <label>128v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/128v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V128v</canvasslug>
@@ -2838,7 +2838,7 @@
       <shortid>vat/129r</shortid>
       <label>129r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/129r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V129r</canvasslug>
@@ -2849,7 +2849,7 @@
       <shortid>vat/129v</shortid>
       <label>129v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/129v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V129v</canvasslug>
@@ -2860,7 +2860,7 @@
       <shortid>vat/130r</shortid>
       <label>130r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/130r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V130r</canvasslug>
@@ -2871,7 +2871,7 @@
       <shortid>vat/130v</shortid>
       <label>130v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/130v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V130v</canvasslug>
@@ -2882,7 +2882,7 @@
       <shortid>vat/131r</shortid>
       <label>131r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/131r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V131r</canvasslug>
@@ -2893,7 +2893,7 @@
       <shortid>vat/131v</shortid>
       <label>131v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/131v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V131v</canvasslug>
@@ -2904,7 +2904,7 @@
       <shortid>vat/132r</shortid>
       <label>132r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/132r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V132r</canvasslug>
@@ -2915,7 +2915,7 @@
       <shortid>vat/132v</shortid>
       <label>132v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/132v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V132v</canvasslug>
@@ -2926,7 +2926,7 @@
       <shortid>vat/133r</shortid>
       <label>133r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/133r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V133r</canvasslug>
@@ -2937,7 +2937,7 @@
       <shortid>vat/133v</shortid>
       <label>133v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/133v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V133v</canvasslug>
@@ -2948,7 +2948,7 @@
       <shortid>vat/134r</shortid>
       <label>134r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/134r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V134r</canvasslug>
@@ -2959,7 +2959,7 @@
       <shortid>vat/134v</shortid>
       <label>134v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/134v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V134v</canvasslug>
@@ -2970,7 +2970,7 @@
       <shortid>vat/135r</shortid>
       <label>135r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/135r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V135r</canvasslug>
@@ -2981,7 +2981,7 @@
       <shortid>vat/135v</shortid>
       <label>135v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/135v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V135v</canvasslug>
@@ -2992,7 +2992,7 @@
       <shortid>vat/136r</shortid>
       <label>136r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/136r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V136r</canvasslug>
@@ -3003,7 +3003,7 @@
       <shortid>vat/136v</shortid>
       <label>136v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/136v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V136v</canvasslug>
@@ -3014,7 +3014,7 @@
       <shortid>vat/137r</shortid>
       <label>137r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/137r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V137r</canvasslug>
@@ -3025,7 +3025,7 @@
       <shortid>vat/137v</shortid>
       <label>137v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/137v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V137v</canvasslug>
@@ -3036,7 +3036,7 @@
       <shortid>vat/138r</shortid>
       <label>138r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/138r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V138r</canvasslug>
@@ -3047,7 +3047,7 @@
       <shortid>vat/138v</shortid>
       <label>138v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/138v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V138v</canvasslug>
@@ -3058,7 +3058,7 @@
       <shortid>vat/139r</shortid>
       <label>139r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/139r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V139r</canvasslug>
@@ -3069,7 +3069,7 @@
       <shortid>vat/139v</shortid>
       <label>139v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/139v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V139v</canvasslug>
@@ -3080,7 +3080,7 @@
       <shortid>vat/140r</shortid>
       <label>140r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/140r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V140r</canvasslug>
@@ -3091,7 +3091,7 @@
       <shortid>vat/140v</shortid>
       <label>140v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/140v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V140v</canvasslug>
@@ -3102,7 +3102,7 @@
       <shortid>vat/141r</shortid>
       <label>141r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/141r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V141r</canvasslug>
@@ -3113,7 +3113,7 @@
       <shortid>vat/141v</shortid>
       <label>141v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/141v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V141v</canvasslug>
@@ -3124,7 +3124,7 @@
       <shortid>vat/142r</shortid>
       <label>142r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/142r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V142r</canvasslug>
@@ -3135,7 +3135,7 @@
       <shortid>vat/142v</shortid>
       <label>142v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/142v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V142v</canvasslug>
@@ -3146,7 +3146,7 @@
       <shortid>vat/143r</shortid>
       <label>143r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/143r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V143r</canvasslug>
@@ -3157,7 +3157,7 @@
       <shortid>vat/143v</shortid>
       <label>143v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/143v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V143v</canvasslug>
@@ -3168,7 +3168,7 @@
       <shortid>vat/144r</shortid>
       <label>144r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/144r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V144r</canvasslug>
@@ -3179,7 +3179,7 @@
       <shortid>vat/144v</shortid>
       <label>144v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/144v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V144v</canvasslug>
@@ -3190,7 +3190,7 @@
       <shortid>vat/145r</shortid>
       <label>145r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/145r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V145r</canvasslug>
@@ -3201,7 +3201,7 @@
       <shortid>vat/145v</shortid>
       <label>145v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/145v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V145v</canvasslug>
@@ -3212,7 +3212,7 @@
       <shortid>vat/146r</shortid>
       <label>146r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/146r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V146r</canvasslug>
@@ -3223,7 +3223,7 @@
       <shortid>vat/146v</shortid>
       <label>146v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/146v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V146v</canvasslug>
@@ -3234,7 +3234,7 @@
       <shortid>vat/147r</shortid>
       <label>147r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/147r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V147r</canvasslug>
@@ -3245,7 +3245,7 @@
       <shortid>vat/147v</shortid>
       <label>147v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/147v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V147v</canvasslug>
@@ -3256,7 +3256,7 @@
       <shortid>vat/148r</shortid>
       <label>148r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/148r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V148r</canvasslug>
@@ -3267,7 +3267,7 @@
       <shortid>vat/148v</shortid>
       <label>148v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/148v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V148v</canvasslug>
@@ -3278,7 +3278,7 @@
       <shortid>vat/149r</shortid>
       <label>149r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/149r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V149r</canvasslug>
@@ -3289,7 +3289,7 @@
       <shortid>vat/149v</shortid>
       <label>149v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/149v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V149v</canvasslug>
@@ -3300,7 +3300,7 @@
       <shortid>vat/150r</shortid>
       <label>150r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/150r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V150r</canvasslug>
@@ -3311,7 +3311,7 @@
       <shortid>vat/150v</shortid>
       <label>150v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/150v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V150v</canvasslug>
@@ -3322,7 +3322,7 @@
       <shortid>vat/151r</shortid>
       <label>151r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/151r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V151r</canvasslug>
@@ -3333,7 +3333,7 @@
       <shortid>vat/151v</shortid>
       <label>151v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/151v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V151v</canvasslug>
@@ -3344,7 +3344,7 @@
       <shortid>vat/152r</shortid>
       <label>152r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/152r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V152r</canvasslug>
@@ -3355,7 +3355,7 @@
       <shortid>vat/152v</shortid>
       <label>152v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/152v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V152v</canvasslug>
@@ -3366,7 +3366,7 @@
       <shortid>vat/153r</shortid>
       <label>153r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/153r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V153r</canvasslug>
@@ -3377,7 +3377,7 @@
       <shortid>vat/153v</shortid>
       <label>153v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/153v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V153v</canvasslug>
@@ -3388,7 +3388,7 @@
       <shortid>vat/154r</shortid>
       <label>154r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/154r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V154r</canvasslug>
@@ -3399,7 +3399,7 @@
       <shortid>vat/154v</shortid>
       <label>154v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/154v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V154v</canvasslug>
@@ -3410,7 +3410,7 @@
       <shortid>vat/155r</shortid>
       <label>155r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/155r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V155r</canvasslug>
@@ -3421,7 +3421,7 @@
       <shortid>vat/155v</shortid>
       <label>155v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/155v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V155v</canvasslug>
@@ -3432,7 +3432,7 @@
       <shortid>vat/156r</shortid>
       <label>156r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/156r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V156r</canvasslug>
@@ -3443,7 +3443,7 @@
       <shortid>vat/156v</shortid>
       <label>156v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/156v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V156v</canvasslug>
@@ -3454,7 +3454,7 @@
       <shortid>vat/157r</shortid>
       <label>157r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/157r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V157r</canvasslug>
@@ -3465,7 +3465,7 @@
       <shortid>vat/157v</shortid>
       <label>157v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/157v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V157v</canvasslug>
@@ -3476,7 +3476,7 @@
       <shortid>vat/158r</shortid>
       <label>158r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/158r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V158r</canvasslug>
@@ -3487,7 +3487,7 @@
       <shortid>vat/158v</shortid>
       <label>158v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/158v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V158v</canvasslug>
@@ -3498,7 +3498,7 @@
       <shortid>vat/159r</shortid>
       <label>159r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/159r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V159r</canvasslug>
@@ -3509,7 +3509,7 @@
       <shortid>vat/159v</shortid>
       <label>159v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/159v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V159v</canvasslug>
@@ -3520,7 +3520,7 @@
       <shortid>vat/160r</shortid>
       <label>160r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/160r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V160r</canvasslug>
@@ -3531,7 +3531,7 @@
       <shortid>vat/160v</shortid>
       <label>160v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/160v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V160v</canvasslug>
@@ -3542,7 +3542,7 @@
       <shortid>vat/161r</shortid>
       <label>161r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/161r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V161r</canvasslug>
@@ -3553,7 +3553,7 @@
       <shortid>vat/161v</shortid>
       <label>161v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/161v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V161v</canvasslug>
@@ -3564,7 +3564,7 @@
       <shortid>vat/162r</shortid>
       <label>162r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/162r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V162r</canvasslug>
@@ -3575,7 +3575,7 @@
       <shortid>vat/162v</shortid>
       <label>162v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/162v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V162v</canvasslug>
@@ -3586,7 +3586,7 @@
       <shortid>vat/163r</shortid>
       <label>163r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/163r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V163r</canvasslug>
@@ -3597,7 +3597,7 @@
       <shortid>vat/163v</shortid>
       <label>163v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/163v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V163v</canvasslug>
@@ -3608,7 +3608,7 @@
       <shortid>vat/164r</shortid>
       <label>164r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/164r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V164r</canvasslug>
@@ -3619,7 +3619,7 @@
       <shortid>vat/164v</shortid>
       <label>164v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/164v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V164v</canvasslug>
@@ -3630,7 +3630,7 @@
       <shortid>vat/165r</shortid>
       <label>165r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/165r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V165r</canvasslug>
@@ -3641,7 +3641,7 @@
       <shortid>vat/165v</shortid>
       <label>165v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/165v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V165v</canvasslug>
@@ -3652,7 +3652,7 @@
       <shortid>vat/166r</shortid>
       <label>166r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/166r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V166r</canvasslug>
@@ -3663,7 +3663,7 @@
       <shortid>vat/166v</shortid>
       <label>166v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/166v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V166v</canvasslug>
@@ -3674,7 +3674,7 @@
       <shortid>vat/167r</shortid>
       <label>167r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/167r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V167r</canvasslug>
@@ -3685,7 +3685,7 @@
       <shortid>vat/167v</shortid>
       <label>167v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/167v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V167v</canvasslug>
@@ -3696,7 +3696,7 @@
       <shortid>vat/168r</shortid>
       <label>168r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/168r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V168r</canvasslug>
@@ -3707,7 +3707,7 @@
       <shortid>vat/168v</shortid>
       <label>168v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/168v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V168v</canvasslug>
@@ -3718,7 +3718,7 @@
       <shortid>vat/169r</shortid>
       <label>169r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/169r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V169r</canvasslug>
@@ -3729,7 +3729,7 @@
       <shortid>vat/169v</shortid>
       <label>169v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/169v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V169v</canvasslug>
@@ -3740,7 +3740,7 @@
       <shortid>vat/170r</shortid>
       <label>170r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/170r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V170r</canvasslug>
@@ -3751,7 +3751,7 @@
       <shortid>vat/170v</shortid>
       <label>170v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/170v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V170v</canvasslug>
@@ -3762,7 +3762,7 @@
       <shortid>vat/171r</shortid>
       <label>171r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/171r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V171r</canvasslug>
@@ -3773,7 +3773,7 @@
       <shortid>vat/171v</shortid>
       <label>171v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/171v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V171v</canvasslug>
@@ -3784,7 +3784,7 @@
       <shortid>vat/172r</shortid>
       <label>172r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/172r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V172r</canvasslug>
@@ -3795,7 +3795,7 @@
       <shortid>vat/172v</shortid>
       <label>172v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/172v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V172v</canvasslug>
@@ -3806,7 +3806,7 @@
       <shortid>vat/173r</shortid>
       <label>173r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/173r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V173r</canvasslug>
@@ -3817,7 +3817,7 @@
       <shortid>vat/173v</shortid>
       <label>173v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/173v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V173v</canvasslug>
@@ -3828,7 +3828,7 @@
       <shortid>vat/174r</shortid>
       <label>174r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/174r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V174r</canvasslug>
@@ -3839,7 +3839,7 @@
       <shortid>vat/174v</shortid>
       <label>174v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/174v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V174v</canvasslug>
@@ -3850,7 +3850,7 @@
       <shortid>vat/175r</shortid>
       <label>175r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/175r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V175r</canvasslug>
@@ -3861,7 +3861,7 @@
       <shortid>vat/175v</shortid>
       <label>175v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/175v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V175v</canvasslug>
@@ -3872,7 +3872,7 @@
       <shortid>vat/176r</shortid>
       <label>176r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/176r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V176r</canvasslug>
@@ -3883,7 +3883,7 @@
       <shortid>vat/176v</shortid>
       <label>176v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/176v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V176v</canvasslug>
@@ -3894,7 +3894,7 @@
       <shortid>vat/177r</shortid>
       <label>177r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/177r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V177r</canvasslug>
@@ -3905,7 +3905,7 @@
       <shortid>vat/177v</shortid>
       <label>177v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/177v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V177v</canvasslug>
@@ -3916,7 +3916,7 @@
       <shortid>vat/178r</shortid>
       <label>178r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/178r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V178r</canvasslug>
@@ -3927,7 +3927,7 @@
       <shortid>vat/178v</shortid>
       <label>178v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/178v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V178v</canvasslug>
@@ -3938,7 +3938,7 @@
       <shortid>vat/179r</shortid>
       <label>179r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/179r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V179r</canvasslug>
@@ -3949,7 +3949,7 @@
       <shortid>vat/179v</shortid>
       <label>179v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/179v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V179v</canvasslug>
@@ -3960,7 +3960,7 @@
       <shortid>vat/180r</shortid>
       <label>180r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/180r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V180r</canvasslug>
@@ -3971,7 +3971,7 @@
       <shortid>vat/180v</shortid>
       <label>180v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/180v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V180v</canvasslug>
@@ -3982,7 +3982,7 @@
       <shortid>vat/181r</shortid>
       <label>181r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/181r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V181r</canvasslug>
@@ -3993,7 +3993,7 @@
       <shortid>vat/181v</shortid>
       <label>181v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/181v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V181v</canvasslug>
@@ -4004,7 +4004,7 @@
       <shortid>vat/182r</shortid>
       <label>182r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/182r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V182r</canvasslug>
@@ -4015,7 +4015,7 @@
       <shortid>vat/182v</shortid>
       <label>182v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/182v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V182v</canvasslug>
@@ -4026,7 +4026,7 @@
       <shortid>vat/183r</shortid>
       <label>183r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/183r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V183r</canvasslug>
@@ -4037,7 +4037,7 @@
       <shortid>vat/183v</shortid>
       <label>183v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/183v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V183v</canvasslug>
@@ -4048,7 +4048,7 @@
       <shortid>vat/184r</shortid>
       <label>184r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/184r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V184r</canvasslug>
@@ -4059,7 +4059,7 @@
       <shortid>vat/184v</shortid>
       <label>184v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/184v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V184v</canvasslug>
@@ -4070,7 +4070,7 @@
       <shortid>vat/185r</shortid>
       <label>185r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/185r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V185r</canvasslug>
@@ -4081,7 +4081,7 @@
       <shortid>vat/185v</shortid>
       <label>185v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/185v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V185v</canvasslug>
@@ -4092,7 +4092,7 @@
       <shortid>vat/186r</shortid>
       <label>186r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/186r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V186r</canvasslug>
@@ -4103,7 +4103,7 @@
       <shortid>vat/186v</shortid>
       <label>186v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/186v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V186v</canvasslug>
@@ -4114,7 +4114,7 @@
       <shortid>vat/187r</shortid>
       <label>187r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/187r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V187r</canvasslug>
@@ -4125,7 +4125,7 @@
       <shortid>vat/187v</shortid>
       <label>187v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/187v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V187v</canvasslug>
@@ -4136,7 +4136,7 @@
       <shortid>vat/188r</shortid>
       <label>188r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/188r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V188r</canvasslug>
@@ -4147,7 +4147,7 @@
       <shortid>vat/188v</shortid>
       <label>188v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/188v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V188v</canvasslug>
@@ -4158,7 +4158,7 @@
       <shortid>vat/189r</shortid>
       <label>189r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/189r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V189r</canvasslug>
@@ -4169,7 +4169,7 @@
       <shortid>vat/189v</shortid>
       <label>189v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/189v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V189v</canvasslug>
@@ -4180,7 +4180,7 @@
       <shortid>vat/190r</shortid>
       <label>190r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/190r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V190r</canvasslug>
@@ -4191,7 +4191,7 @@
       <shortid>vat/190v</shortid>
       <label>190v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/190v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V190v</canvasslug>
@@ -4202,7 +4202,7 @@
       <shortid>vat/191r</shortid>
       <label>191r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/191r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V191r</canvasslug>
@@ -4213,7 +4213,7 @@
       <shortid>vat/191v</shortid>
       <label>191v</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/191v/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V191v</canvasslug>
@@ -4224,7 +4224,7 @@
       <shortid>vat/192r</shortid>
       <label>192r</label>
       <hasISurfaces>
-        <ISurface ref="#vatlat4284/item1">
+        <ISurface ref="#vat/item1">
           <shortid>vat/192r/item1</shortid>
           <canonical>true</canonical>
           <canvasslug>V192r</canvasslug>

@@ -2,14 +2,14 @@
 <codex>
 	<head>
 		<type>manuscript</type>
-		<shortid>vatlat918</shortid>
-		<title>Vatican City, Biblioteca Apostolica Vaticana, vat. lat. 918</title>
+		<shortid>vatlat981</shortid>
+		<title>Vatican City, Biblioteca Apostolica Vaticana, vat. lat. 981</title>
 	  <initial>V</initial>
 	  <!-- contains Ripa determinationes-->
 		<hasItems>
 			<item>
 				<canonical>true</canonical>
-				<shortid>vatlat918/item1</shortid>
+				<shortid>vatlat981/item1</shortid>
 			  <holdingInstitution>http://scta.info/resource/I-i9ujd3</holdingInstitution>
 			  <canvasBase>https://digi.vatlib.it/iiif/MSS_Vat.lat.981/canvas/</canvasBase>
 			  <manifestOfficial>https://digi.vatlib.it/iiif/MSS_Vat.lat.981/manifest.json</manifestOfficial>
