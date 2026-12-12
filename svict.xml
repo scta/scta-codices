@@ -12,7 +12,7 @@
 				<canonical>true</canonical>
 				<shortid>svict/item1</shortid>
 				<canvasBase>http://scta.info/iiif/svict/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/svict/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

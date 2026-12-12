@@ -12,7 +12,7 @@
         <canonical>true</canonical>
         <shortid>sorb/item1</shortid>
         <canvasBase>http://scta.info/iiif/sorb/canvas/</canvasBase>
-        <manifestOfficial/>
+        <manifestOfficial>https://scta.info/iiif/codex/sorb/manifest</manifestOfficial>
       </item>
     </hasItems>
   </head>

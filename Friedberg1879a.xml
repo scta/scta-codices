@@ -10,7 +10,7 @@
         <canonical>true</canonical>
         <shortid>Friedberg1879a/item1</shortid>
         <canvasBase>http://scta.info/iiif/Friedberg1879a/canvas/</canvasBase>
-        <manifestOfficial/>
+        <manifestOfficial>https://scta.info/iiif/codex/Friedberg1879a/manifest</manifestOfficial>
       </item>
     </hasItems>
   </head>

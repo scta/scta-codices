@@ -13,7 +13,7 @@
 				<shortid>pal/item1</shortid>
 			  <holdingInstitution>http://scta.info/resource/I-i9ujd3</holdingInstitution>
 				<canvasBase>http://scta.info/iiif/pal/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/pal/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

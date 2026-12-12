@@ -12,7 +12,7 @@
 				<shortid>hopkinsMSB19/item1</shortid>
 			  <holdingInstitution>http://scta.info/resource/I-bne8en</holdingInstitution>
 				<canvasBase>http://scta.info/iiif/hopkinsMSB19/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/hopkinsMSB19/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

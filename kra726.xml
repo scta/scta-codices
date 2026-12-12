@@ -11,7 +11,7 @@
 				<canonical>true</canonical>
 				<shortid>kra726/item1</shortid>
 				<canvasBase>http://scta.info/iiif/kra726/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/kra726/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

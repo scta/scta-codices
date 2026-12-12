@@ -11,7 +11,7 @@
 				<canonical>true</canonical>
 				<shortid>venz253/item1</shortid>
 				<canvasBase>http://scta.info/iiif/venz253/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/venz253/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

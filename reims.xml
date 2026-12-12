@@ -12,7 +12,7 @@
 				<canonical>true</canonical>
 				<shortid>reims/item1</shortid>
 				<canvasBase>http://scta.info/iiif/reims/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/reims/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

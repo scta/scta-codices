@@ -15,7 +15,7 @@
 				<shortid>penn855/item1</shortid>
 			  <holdingInstitution>http://scta.info/resource/I-pdn3as</holdingInstitution>
 				<canvasBase>https://scta.info/iiif/penn855/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/penn855/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

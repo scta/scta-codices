@@ -12,7 +12,7 @@
         <canonical>true</canonical>
         <shortid>erlang/item1</shortid>
         <canvasBase>http://scta.info/iiif/erlang/canvas/</canvasBase>
-        <manifestOfficial/>
+        <manifestOfficial>https://scta.info/iiif/codex/erlang/manifest</manifestOfficial>
       </item>
     </hasItems>
   </head>

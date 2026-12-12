@@ -13,7 +13,7 @@
 				<shortid>penn/item1</shortid>
 			  <holdingInstitution>http://scta.info/resource/I-pdn3as</holdingInstitution>
 				<canvasBase>http://scta.info/iiif/penn/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/penn/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

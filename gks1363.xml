@@ -11,7 +11,7 @@
 				<canonical>true</canonical>
 				<shortid>gks1363/item1</shortid>
 				<canvasBase>http://scta.info/iiif/gks1363/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/gks1363/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>

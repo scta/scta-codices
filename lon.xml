@@ -12,7 +12,7 @@
 				<canonical>true</canonical>
 				<shortid>lon/item1</shortid>
 				<canvasBase>http://scta.info/iiif/lon/canvas/</canvasBase>
-				<manifestOfficial/>
+				<manifestOfficial>https://scta.info/iiif/codex/lon/manifest</manifestOfficial>
 			</item>
 		</hasItems>
 	</head>
